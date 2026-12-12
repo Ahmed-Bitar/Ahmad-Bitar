@@ -2,7 +2,7 @@
 
 ### Backend Developer | C# | ASP.NET Core
 
-I'm a Computer Science student and Backend Developer focused on building secure, maintainable, and scalable backend applications using the .NET ecosystem.
+I'm a Backend Developer focused on building secure, maintainable, and scalable backend applications using the .NET ecosystem.
 
 I enjoy designing RESTful APIs, working with databases, and applying software engineering principles to real-world projects.
 
@@ -21,7 +21,6 @@ I enjoy designing RESTful APIs, working with databases, and applying software en
 **Database**
 - SQL Server
 - Database Design
-- Entity Framework Core
 
 **Authentication & Security**
 - JWT Authentication
