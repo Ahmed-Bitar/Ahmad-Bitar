@@ -11,13 +11,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Bitar-5b3cc4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
-### 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <a href="https://go-skill-icons.vercel.app">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,cs,dotnet,git,github,sqlserver,vscode,postman&perline=9" alt="Tech Stack Icons" />
-  </a>
-</p>
 
 # Hi, I'm Ahmad Bitar 👋
 ### Backend Developer | C# | ASP.NET Core
@@ -37,9 +30,13 @@ I enjoy working with backend architecture, database management, authentication s
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -72,8 +69,9 @@ I enjoy working with backend architecture, database management, authentication s
 **Tools & Libraries**
 - Mapster
 - Swagger / OpenAPI
+- Postman
 - Git & GitHub
-- Visual Studio
+- Visual Studio & VS Code
 
 ---
 
