@@ -1,75 +1,75 @@
 # Hi, I'm Ahmad Bitar 👋
-
 ### Backend Developer | C# | ASP.NET Core
 
-I'm a Backend Developer focused on building secure, maintainable, and scalable backend applications using the .NET ecosystem.
-
-I enjoy designing RESTful APIs, working with databases, and applying software engineering principles to real-world projects.
+I'm a Backend Developer specializing in the **.NET ecosystem**, focused on building secure RESTful APIs, web applications, and maintainable backend systems.  
+I enjoy working with backend architecture, database management, authentication systems, and modern software design patterns.
 
 ---
 
-## 🚀 Technical Skills
+### 💻 Tech Stack
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+
+---
+
+### 🚀 Technical Skills
 
 **Backend Development**
 - C#
 - ASP.NET Core Web API
-- RESTful APIs
-- Entity Framework Core
-- LINQ
+- ASP.NET Core MVC
+- RESTful API Development
+- Entity Framework Core & LINQ
 - FastEndpoints
 
 **Database**
-- SQL Server
-- Database Design
+- Microsoft SQL Server
+- Relational Database Design
+
+**Architecture & Design Patterns**
+- Clean Architecture
+- SOLID Principles
+- CQRS & MediatR
+- Dependency Injection
+- Repository Pattern
 
 **Authentication & Security**
-- JWT Authentication
+- JWT Authentication & Refresh Tokens
 - ASP.NET Core Identity
 - Role-Based Authorization
 
-**Architecture & Design**
-- Clean Architecture
-- SOLID Principles
-- Dependency Injection
-- Repository Pattern
-- CQRS Fundamentals
-
 **Tools & Libraries**
-- Git & GitHub
-- Swagger / OpenAPI
 - Mapster
+- Swagger / OpenAPI
+- Git & GitHub
 - Visual Studio
 
 ---
 
-## 📚 Currently Learning
-
+### 📚 Currently Learning
 - Advanced ASP.NET Core
-- Software Architecture
-- Design Patterns
-- Advanced API Development
+- Software Architecture & Design Patterns
+- Backend Performance & Optimization
 
 ---
 
-## 🎯 My Goals
-
-- Build production-quality backend applications.
-- Improve software architecture and clean code skills.
-- Develop secure and scalable REST APIs.
-- Become a professional .NET Backend Developer.
-
----
-
-## 💻 Tech Stack
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### 🎯 Goals
+- Build scalable and maintainable backend systems.
+- Improve software architecture and clean code practices.
+- Develop secure and well-structured RESTful APIs and MVC applications.
+- Grow as a professional .NET Backend Developer.
 
 ---
 
-## 📫 Connect With Me
-
-- GitHub: [Ahmed-Bitar](https://github.com/Ahmed-Bitar)
+### 📫 Connect With Me
+[![GitHub](https://img.shields.io/badge/GitHub-Ahmed--Bitar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahmed-Bitar)
