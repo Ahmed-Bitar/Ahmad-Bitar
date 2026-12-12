@@ -14,9 +14,7 @@
  🛠️ Tech Stack & Tools
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,cs,dotnet,postgres,mysql,git,github,vscode,postman&perline=10" alt="Tech Stack Icons" />
-  </a>
+  <img src="https://skills.syvixor.com/api/icons?i=html,css,cs,dotnet,sqlserver,git,github,postman" alt="Tech Stack" />
 </p>
 
 
