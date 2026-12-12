@@ -7,8 +7,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Location-T%C3%BCrkiye-4b2c82?style=flat-square" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=Ahmed-Bitar&label=Profile%20Views&color=0f8a9d&style=flat-square" alt="Profile Views" />
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-5b3cc4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/ahmad-bitar-469778299/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Bitar-5b3cc4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -87,3 +87,4 @@ I enjoy working with backend architecture, database management, authentication s
 
 ### 📫 Connect With Me
 [![GitHub](https://img.shields.io/badge/GitHub-Ahmed--Bitar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahmed-Bitar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad%20Bitar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-bitar-469778299/)
