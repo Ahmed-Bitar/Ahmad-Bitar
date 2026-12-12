@@ -14,8 +14,8 @@
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,cs,dotnet,postgres,mysql,git,github,vscode,postman&perline=10" alt="Tech Stack Icons" />
+  <a href="https://go-skill-icons.vercel.app">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,cs,dotnet,postgres,mysql,git,github,sqlserver,vscode,postman&perline=10" alt="Tech Stack Icons" />
   </a>
 </p>
 
