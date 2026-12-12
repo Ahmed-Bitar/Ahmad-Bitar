@@ -11,11 +11,11 @@
     <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Bitar-5b3cc4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
-🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <a href="https://skills.syvixor.com">
-    <img src="https://skills.syvixor.com/api/icons?i=html,css,cs,dotnet,postgres,mysql,git,github,sqlserver,vscode,postman&perline=11" alt="Tech Stack Icons" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,cs,dotnet,postgres,mysql,git,github,vscode,postman&perline=10" alt="Tech Stack Icons" />
   </a>
 </p>
 
