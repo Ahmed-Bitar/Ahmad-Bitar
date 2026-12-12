@@ -1,31 +1,18 @@
 ![Header Banner](https://capsule-render.vercel.app/api?type=rect&color=0:4b2c82,100:0f8a9d&height=160&section=header)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=4AA8FF&center=true&vCenter=true&width=500&lines=.NET+Backend+Developer;C%23+%7C+ASP.NET+Core+%7C+CQRS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=4AA8FF&center=true&vCenter=true&width=520&lines=Backend+Developer;C%23+%7C+ASP.NET+Core+%7C+CQRS" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-T%C3%BCrkiye-4b2c82?style=flat-square" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0f8a9d&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Ahmed-Bitar&label=Profile%20Views&color=0f8a9d&style=flat-square" alt="Profile Views" />
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-5b3cc4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
-<p align="center">
-  Backend-focused developer building clean, scalable APIs and web applications with <strong>C#</strong>, <strong>ASP.NET Core</strong>, <strong>EF Core</strong>, and <strong>SQL Server</strong>.
-</p>
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p># Hi, I'm Ahmad Bitar 👋
+# Hi, I'm Ahmad Bitar 👋
 ### Backend Developer | C# | ASP.NET Core
 
 I'm a Backend Developer specializing in the **.NET ecosystem**, focused on building secure RESTful APIs, web applications, and maintainable backend systems.  
